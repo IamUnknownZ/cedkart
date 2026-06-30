@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: tilt-kart-server
+    env: node
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: PORT
+        value: 3000
+      - key: CLIENT_URL
+        sync: false

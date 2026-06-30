@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "TiltKart",
+    "slug": "tilt-kart",
+    "version": "1.0.0",
+    "orientation": "landscape",
+    "scheme": "tiltkart",
+    "plugins": [
+      "expo-router",
+      "@shopify/react-native-skia",
+      "expo-screen-orientation"
+    ],
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0a0a0f"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
